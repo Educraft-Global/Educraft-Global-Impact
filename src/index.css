@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #1e3a8a;
+    --color-secondary: #059669;
+    --color-accent: #f59e0b;
+
+    --background-image-hero: url("./assets/images/educraft1.jpg");
+}
+
+@layer base{
+    html{
+      scroll-behavior: smooth;
+    }
+
+    body{
+      @apply bg-white text-slate-800;
+    }
+}
